@@ -16,4 +16,4 @@ autogen-agentchat>=0.2.35,<0.3; python_version >= "3.11" and python_version < "3
 # .claude/agents/*.md frontmatter with a real parser. A hand-rolled check
 # previously accepted `description: Agent 007: Joe ...`, which is invalid YAML,
 # so the shipped chief-of-staff projection could not have been loaded.
-PyYAML>=6.0
+PyYAML>=6.0.4
